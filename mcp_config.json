@@ -1,0 +1,7 @@
+{
+  "weather": {
+    "transport": "stdio",
+    "command": "python",
+    "args": ["weather.py"]
+  }
+}
